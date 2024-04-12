@@ -1,0 +1,51 @@
+In today's video, I'm going to teach you n8n tutorial for beginners, how to build AI automations for free, step by step.
+
+We're going to use the n8n assistant to quickly generate an automation workflow, then connect the required apps, test it, and optionally publish it.
+
+This is a great beginner-friendly way to get started because instead of building everything manually from scratch, you can let the assistant create the initial structure for you and then simply finish the setup.
+
+To begin, open the n8n assistant page in your browser.
+
+Once you're there, you'll see a prompt area where you can describe the automation you want to build.
+
+In this example, type in the request to automate LinkedIn scraping with Sales Navigator and external API and n8n.
+
+The goal here is to be specific enough that the assistant understands what kind of workflow you want generated.
+
+Clear prompts usually lead to better results, so try to match the request exactly and avoid unnecessary extra wording.
+
+After entering the prompt, click submit.
+
+At this point, the assistant will begin generating the workflow for you.
+
+Give it a moment to process the request.
+
+Depending on the complexity of the automation and your connection speed, this may take a little time, so just wait until the workflow is fully created.
+
+Once it appears, you should be able to review the apps and steps that were added automatically.
+
+Next, click on one of the apps in the generated workflow.
+
+If that app requires authentication, you'll need to enter your API token or connect your account before the workflow can run properly.
+
+Do the same for any other app that still needs setup.
+
+This part is important because even if the workflow logic is generated correctly, it won't execute unless all required connections are ready.
+
+As a best practice, make sure your credentials are entered in the proper field and that the app shows as connected before moving on.
+
+When both apps are ready and all required credentials have been added, click execute.
+
+This will run the workflow so you can test whether everything is working as expected.
+
+Watch the execution results carefully and confirm that the automation completes without errors.
+
+If something doesn't work, double check the app connections and authentication settings before trying again.
+
+Finally, if you're happy with the workflow and want to keep using it, click publish.
+
+This step is optional, but it's useful if you want to save and share the automation or make it available for ongoing use.
+
+And that's it.
+
+That's a simple way to start building AI automations in n8n for free using the assistant generated workflow approach.
