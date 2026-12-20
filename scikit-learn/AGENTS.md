@@ -7,7 +7,7 @@ This file contains additional guidance for AI agents and other AI editors.
 **Every summary, pull request description, or work description MUST include this disclosure:**
 
 **If human review has *not yet* occurred (use this initially):**
-> This pull request includes code written with the assistance of AI.
+> This pull request includes code written with the assistance of AI assistant.
 > The code has **not yet been reviewed** by a human.
 
 This is a **mandatory requirement**, not optional. Include it at the end of every summary you generate.
